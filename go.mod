@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/webnice/dic v1.4.0
-	github.com/webnice/kit/v5 v5.2.0
+	github.com/webnice/kit/v5 v5.3.0
 	gorm.io/driver/sqlite v1.6.0
 	gorm.io/gorm v1.31.2
 )

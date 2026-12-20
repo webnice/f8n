@@ -26,8 +26,8 @@ github.com/stretchr/testify v1.8.4 h1:CcVxjf3Q8PM0mHUKJCdn+eZZtm5yQwehR5yeSVQQcU
 github.com/stretchr/testify v1.8.4/go.mod h1:sz/lmYIOXD/1dqDmKjjqLyZ2RngseejIcXlSw2iwfAo=
 github.com/webnice/dic v1.4.0 h1:QykGh77eGLS1rKniZ2F+HFRMGtw0Dfdi4s7j1smCtLw=
 github.com/webnice/dic v1.4.0/go.mod h1:1eM1bn5o2yKM5hlpGZ+LJDHihK1Iuk/VSvcAq0dHQk0=
-github.com/webnice/kit/v5 v5.2.0 h1:3oRzV4nNl1aHfpK1gEY35iAwuGgAnsEGgoDemkzmqhc=
-github.com/webnice/kit/v5 v5.2.0/go.mod h1:6b0JIg7VmhTqirNuS1HCvvR+Arsqc16eAKnywaGdErc=
+github.com/webnice/kit/v5 v5.3.0 h1:ZD50QdJmVr3tfpU1u1AEflwFX2wYtd7/sz0tA+NfEqs=
+github.com/webnice/kit/v5 v5.3.0/go.mod h1:6b0JIg7VmhTqirNuS1HCvvR+Arsqc16eAKnywaGdErc=
 golang.org/x/crypto v0.62.0 h1:fnfBGeDTM7ALeYoo88VbAksoKfWscObCOiUvImAbwZo=
 golang.org/x/crypto v0.62.0/go.mod h1:qywgRrkk8CUzHAezvsBJWGQjrBXHTAgebh8POubonFg=
 golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
